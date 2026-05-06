@@ -1,0 +1,11 @@
+/* src/app/globals.css */
+@import "tailwindcss";
+
+:root {
+  --font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: #f8fafc;
+  font-family: var(--font-family);
+}
